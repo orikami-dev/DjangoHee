@@ -1,6 +1,6 @@
 # DjangoHee
 
-<p align="center"><img src="images/django.svg" alt="Django, the black cat in a red cap" width="320"></p>
+<p align="center"><img src="images/django.svg" alt="Django, the black cat in a red cap" width="360"></p>
 
 DjangoHee is an Android launcher dedicated to **Super Mario Party Jamboree** (Nintendo Switch).
 It runs the game natively on ARM64 Android phones, from your own legally dumped copy.
