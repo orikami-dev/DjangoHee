@@ -9,12 +9,20 @@ Its mascot, a chubby black cat in a cap, guides you through the installation.
 
 ## How it works
 
-1. **Keys**: DjangoHee asks for your `prod.keys` file and checks that it opens the game.
-2. **Base game**: DjangoHee asks for your dump of Super Mario Party Jamboree 1.0.0 (NSP or XCI) and
-   checks that it is the right game and version. The dump is read in place, never copied.
-3. **Game update (optional)**: the update step will open when the engine supports it.
+DjangoHee makes a `DjangoHee` folder at the root of your phone (it asks for "All files access" once),
+with `keys`, `dump`, `logs` and `saves` inside. Drop your files in `keys` and `dump`: DjangoHee finds
+them by itself as soon as they are there. You can also pick the files by hand.
+
+1. **Keys**: put your `prod.keys` file in `DjangoHee/keys`. DjangoHee checks that it opens the game.
+2. **Base game**: put your dump of Super Mario Party Jamboree 1.0.0 (NSP or XCI) in `DjangoHee/dump`.
+   DjangoHee checks that it is the right game and version; the dump is read in place, never copied.
+3. **Game update (optional)**: put the 2.3.0 update next to it. DjangoHee installs the game as 2.3.0;
+   your saves are kept.
 4. **Preparation**: DjangoHee extracts and prepares the game on the phone (about 6.5 GB of free space
    needed), then the **Play** button appears.
+
+The game's logs and crash reports land in `DjangoHee/logs`, and the save copies made from the in-game
+menu in `DjangoHee/saves`.
 
 Everything stays on your phone: nothing is uploaded.
 
