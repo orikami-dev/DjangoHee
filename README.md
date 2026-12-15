@@ -24,24 +24,21 @@ them by itself as soon as they are there. You can also pick the files by hand.
 The game's logs and crash reports land in `DjangoHee/logs`, and the save copies made from the in-game
 menu in `DjangoHee/saves`.
 
+After each game save, DjangoHee keeps a copy of your saves with a picture of the game. The last 10
+are listed under **Play** as save copies (the oldest are replaced): tap one to go back to that save,
+even after a crash. The game starts at its title screen, then continues from it.
+
 Everything stays on your phone: nothing is uploaded.
-
-## Resume points
-
-After each save the game makes, DjangoHee keeps a copy of your saves with a picture of the game at
-that moment (at most one every 2 minutes, the 10 most recent). They are listed under **Play**: tap one
-to continue from there. Your current saves are kept aside first.
 
 ## Settings
 
 The left menu holds six colour palettes (they also colour the in-game menu and the home screen icon),
-light, dark or automatic mode, the app language (French or English) and the game language, updates,
-reinstalling the game, changing the keys and sharing the log.
+light, dark or automatic mode, the language of the app and of the game, updates, reinstalling the game,
+changing the keys and sharing the log.
 
-The in-game menu has graphics settings, saved at once: internal resolution (100, 75 or 50 % or
-dynamic), upscaler (FSR 1, SGSR or smooth), SMAA, frame generation (30 to 60 fps, from the next
-launch) and forced texture filtering. A finger placed outside the touch controls touches the game's
-own touchscreen.
+In the game, the side menu also holds the graphics settings (internal resolution, FSR 1 or SGSR
+upscaling, SMAA, frame generation, texture filtering), the touch controls and the game's touchscreen.
+The app and the menus are in French or English.
 
 ## Updates
 
