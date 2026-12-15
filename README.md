@@ -1,5 +1,7 @@
 # DjangoHee
 
+<p align="center"><img src="images/django.svg" alt="Django, the black cat in a cap, in the six colour palettes" width="720"></p>
+
 DjangoHee is an Android launcher dedicated to **Super Mario Party Jamboree** (Nintendo Switch).
 It runs the game natively on ARM64 Android phones, from your own legally dumped copy.
 Its mascot, a chubby black cat in a cap, guides you through the installation.
@@ -29,17 +31,38 @@ the game and the turn ("Game of 12/15/26, turn 7"). The last 10 are listed under
 copies (the oldest are replaced): tap one to go back to that save, even after a crash. The game starts
 at its title screen, then continues from it. A copy can be shared as a zip and imported back.
 
-Everything stays on your phone: nothing is uploaded.
+A save exported from your Switch (a JKSV or Checkpoint zip, or the `bqSaveData` file alone) can be
+imported the same way, to pick up your progress. Imported copies are never replaced.
+
+Everything stays on your phone: nothing is uploaded, except what you send to a multiplayer room.
+
+## Play online
+
+**Play | Online**: the Online half opens multiplayer rooms compatible with Eden's. Pick a public room
+from the list, or type an address and a password, choose a nickname (4 to 20 characters), then pick
+local wireless in the game: the room's players are there.
+
+## Cheats
+
+The **Cheats** button holds tricks for solo games only: one controller, and never online. Double dice or
+triple dice every turn and coins at the maximum can be chosen before playing; one-off boosts (coins,
+stars, dice items, the computers' coins) are in the in-game menu. While cheats are on, Online is locked
+and Django turns his cap around to tease you.
+
+**Unlock everything**, in the same bubble, writes the game's own unlocks into your save while the game is
+closed: Ninji, Pauline, every board, the modes and the minigames. They stay afterwards, online and with
+friends too. Your save from before is kept as a copy.
 
 ## Settings
 
 Tap Django, at the bottom right, and the settings pop up as his chat bubbles: six colour palettes
 (they also colour the in-game menu and the home screen icon), light, dark or automatic mode, the
-language of the app and of the game, sounds and vibrations, updates, reinstalling the game, changing
+language of the app and of the game, sounds (muted when the phone is on silent or vibrate) and vibrations, updates, reinstalling the game, changing
 the keys and sharing the log.
 
-**⚙ Game settings**, under **Play**, holds the graphics settings: presets (Saver, Balanced, Beauty),
-internal resolution, FSR 1 or SGSR upscaling, SMAA, frame generation and texture filtering. In the
+**⚙ Settings**, next to **Cheats**, holds the graphics settings: presets (Saver, Balanced, Beauty),
+internal resolution, FSR 1 or SGSR upscaling, SMAA, frame generation and texture filtering. Django
+explains each setting and each choice. In the
 game, the side menu holds them too, with the touch controls and the game's touchscreen.
 The app and the menus are in French or English.
 
