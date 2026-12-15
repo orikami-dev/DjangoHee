@@ -24,20 +24,23 @@ them by itself as soon as they are there. You can also pick the files by hand.
 The game's logs and crash reports land in `DjangoHee/logs`, and the save copies made from the in-game
 menu in `DjangoHee/saves`.
 
-After each game save, DjangoHee keeps a copy of your saves with a picture of the game. The last 10
-are listed under **Play** as save copies (the oldest are replaced): tap one to go back to that save,
-even after a crash. The game starts at its title screen, then continues from it.
+After each game save, DjangoHee keeps a copy of your saves with a picture of the game, named after
+the game and the turn ("Game of 12/15/26, turn 7"). The last 10 are listed under **Play** as save
+copies (the oldest are replaced): tap one to go back to that save, even after a crash. The game starts
+at its title screen, then continues from it. A copy can be shared as a zip and imported back.
 
 Everything stays on your phone: nothing is uploaded.
 
 ## Settings
 
-The left menu holds six colour palettes (they also colour the in-game menu and the home screen icon),
-light, dark or automatic mode, the language of the app and of the game, updates, reinstalling the game,
-changing the keys and sharing the log.
+Tap Django, at the bottom right, and the settings pop up as his chat bubbles: six colour palettes
+(they also colour the in-game menu and the home screen icon), light, dark or automatic mode, the
+language of the app and of the game, sounds and vibrations, updates, reinstalling the game, changing
+the keys and sharing the log.
 
-In the game, the side menu also holds the graphics settings (internal resolution, FSR 1 or SGSR
-upscaling, SMAA, frame generation, texture filtering), the touch controls and the game's touchscreen.
+**⚙ Game settings**, under **Play**, holds the graphics settings: presets (Saver, Balanced, Beauty),
+internal resolution, FSR 1 or SGSR upscaling, SMAA, frame generation and texture filtering. In the
+game, the side menu holds them too, with the touch controls and the game's touchscreen.
 The app and the menus are in French or English.
 
 ## Updates
@@ -51,6 +54,9 @@ Releases contain the APK only.
 - About 6.5 GB of free storage.
 
 ## Legal
+
+DjangoHee uses the Fredoka and Lilita One fonts, under the SIL Open Font License 1.1 (licences
+shipped in the APK).
 
 DjangoHee is not affiliated with or endorsed by Nintendo. Super Mario Party Jamboree is a trademark
 of Nintendo. Do not ask for game files or keys: they will never be shared here.
