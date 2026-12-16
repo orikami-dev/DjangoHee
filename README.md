@@ -34,24 +34,25 @@ at its title screen, then continues from it. A copy can be shared as a zip and i
 A save exported from your Switch (a JKSV or Checkpoint zip, or the `bqSaveData` file alone) can be
 imported the same way, to pick up your progress. Imported copies are never replaced.
 
-Everything stays on your phone: nothing is uploaded, except what you send to a multiplayer room.
+Everything stays on your phone: nothing is uploaded, except what you send to a multiplayer room (1.4.0).
 
-## Play online
+## Playing with friends
 
-**Play | Online**: the Online half opens multiplayer rooms compatible with Eden's. Pick a public room
-from the list, or type an address and a password, choose a nickname (4 to 20 characters), then pick
-local wireless in the game: the room's players are there.
+Up to four players on the same phone, each with a controller. Playing over the internet is **not
+available**: Super Mario Party Jamboree has no local wireless mode, and its friend and worldwide play
+go through Nintendo's online service. The **Online** button of 1.4.0 joined rooms compatible with
+Eden's, but the game never used them; it is hidden from 1.5.0 until a real way to play together works.
 
 ## Cheats
 
-The **Cheats** button holds tricks for solo games only: one controller, and never online. Double dice or
+The **Cheats** button holds tricks for solo games only: one controller. Double dice or
 triple dice every turn and coins at the maximum can be chosen before playing; one-off boosts (coins,
-stars, dice items, the computers' coins) are in the in-game menu. While cheats are on, Online is locked
-and Django turns his cap around to tease you.
+stars, dice items, the computers' coins) are in the in-game menu. While cheats are on, Django turns his
+cap around to tease you.
 
 **Unlock everything**, in the same bubble, writes the game's own unlocks into your save while the game is
-closed: Ninji, Pauline, every board, the modes and the minigames. They stay afterwards, online and with
-friends too. Your save from before is kept as a copy.
+closed: Ninji, Pauline, every board, the modes and the minigames. They stay afterwards, with friends on
+the same phone too. Your save from before is kept as a copy.
 
 ## Settings
 
