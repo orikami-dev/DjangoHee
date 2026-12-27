@@ -50,7 +50,11 @@ Everything stays on your phone: nothing is uploaded.
 
 ## Playing with friends
 
-Up to four players on the same phone, each with a controller. Playing over the internet is **not
+Up to four players on the same phone, each with a controller. Both games show the buttons of the controller in hand,
+Xbox, PlayStation or Switch; if one is taken for another, each player picks their own in the in-game menu, under
+"Buttons shown in the game", and can choose to confirm with the bottom button. The choice stays with the controller.
+
+Playing over the internet is **not
 available**: Super Mario Party Jamboree has no local wireless mode, and its friend and worldwide play
 go through Nintendo's online service. The **Online** button of 1.4.0 joined rooms compatible with
 Eden's, but the game never used them; it is hidden from 1.5.0 until a real way to play together works.
