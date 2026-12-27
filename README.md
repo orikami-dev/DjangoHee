@@ -70,8 +70,8 @@ kept as a copy.
 ## Settings
 
 Tap Django, at the bottom right, and the settings pop up as his chat bubbles: six colour palettes
-(they also colour the in-game menu and the home screen icon), light, dark or automatic mode, the
-language of the app and of the game, sounds (muted when the phone is on silent or vibrate) and vibrations, updates, reinstalling the game, changing
+(they also colour the in-game menu and the home screen icon), light, dark or automatic mode, your name in the
+games, the language of the app and of the game, sounds (muted when the phone is on silent or vibrate) and vibrations, updates, reinstalling the game, changing
 the keys and sharing the log.
 
 **⚙ Settings**, next to **Cheats**, holds the graphics settings: presets (Saver, Balanced, Beauty),
