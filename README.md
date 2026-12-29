@@ -48,7 +48,7 @@ Jamboree 2.4.0 isn't supported yet.
 | Graphics chip | State |
 |---|---|
 | Adreno 740 and newer (Snapdragon 8 Gen 2 and up) | played at length on two chips, smooth |
-| Mali-G77 (2020), Android 12 or later | both games run; choose the Saver preset (Jamboree's busiest board: about 28 pictures a second) |
+| Mali-G77 (2020), Android 12 or later | both games run; choose the Performance preset (Saver before 1.6.1; Jamboree's busiest board: about 28 pictures a second) |
 | Adreno 650 to 730 (2020 to 2022), other Mali chips of 2020 and later | should run with the free driver DjangoHee brings along; not tried yet, tell us |
 
 **Which PCs?** Tried on one so far: Ryzen 5 5600XT, GeForce RTX 3060 Ti, 32 GB, both games at about 60 pictures a second. AMD and Intel graphics
@@ -124,7 +124,7 @@ into your save while the game is closed; your save from before is kept as a copy
 <details>
 <summary><b>Something is wrong?</b></summary>
 
-- **Slow?** Choose the **Saver** preset in the game's settings. On Android, **Graphics driver** lets you try the other one.
+- **Slow?** Choose the **Performance** preset (Saver before 1.6.1) in the game's settings. On Android, **Graphics driver** lets you try the other one.
 - **It closed by itself?** Open DjangoHee again: Django offers to share the log. Logs hold no key and no game file.
 - Windows: entering a board can stop the picture for about a third of a second, while the game loads it.
 - Windows: the processor's temperature only shows while MSI Afterburner is running. Some phones hide theirs from apps.
