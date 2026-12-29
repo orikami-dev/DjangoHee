@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/orikami-dev/DjangoHee/releases/latest"><img src="images/get-android.png" alt="Android: get the APK" width="268"></a>
-  <a href="https://github.com/orikami-dev/DjangoHee/releases/tag/djangohee-pc-v1.0.0"><img src="images/get-windows.png" alt="Windows: get the ZIP" width="268"></a>
+  <a href="https://github.com/orikami-dev/DjangoHee/releases/tag/djangohee-pc-v1.0.1"><img src="images/get-windows.png" alt="Windows: get the ZIP" width="268"></a>
 </p>
 
 DjangoHee plays **Super Mario Party Jamboree** and **Mario Party Superstars** on your phone and on your PC. Both are rebuilt on your own
@@ -124,7 +124,8 @@ into your save while the game is closed; your save from before is kept as a copy
 <details>
 <summary><b>Something is wrong?</b></summary>
 
-- **Slow?** Choose the **Performance** preset (Saver before 1.6.1) in the game's settings. On Android, **Graphics driver** lets you try the other one.
+- **Slow?** In the game's settings, on Android choose the **Performance** preset (Saver before 1.6.1), or try the other **Graphics driver**;
+  on Windows lower **Picture detail**.
 - **It closed by itself?** Open DjangoHee again: Django offers to share the log. Logs hold no key and no game file.
 - Windows: entering a board can stop the picture for about a third of a second, while the game loads it.
 - Windows: the processor's temperature only shows while MSI Afterburner is running. Some phones hide theirs from apps.
