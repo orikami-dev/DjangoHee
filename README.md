@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/orikami-dev/DjangoHee/releases/latest"><img src="images/get-android.png" alt="Android: get the APK" width="268"></a>
-  <a href="https://github.com/orikami-dev/DjangoHee/releases/tag/djangohee-pc-v1.0.1"><img src="images/get-windows.png" alt="Windows: get the ZIP" width="268"></a>
+  <a href="https://github.com/orikami-dev/DjangoHee/releases/tag/djangohee-pc-v1.0.2"><img src="images/get-windows.png" alt="Windows: get the ZIP" width="268"></a>
 </p>
 
 DjangoHee plays **Super Mario Party Jamboree** and **Mario Party Superstars** on your phone and on your PC. Both are rebuilt on your own
