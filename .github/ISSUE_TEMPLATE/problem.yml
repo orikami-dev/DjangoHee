@@ -1,0 +1,29 @@
+name: Report a problem
+description: Something went wrong in a game. / Un jeu a eu un problème.
+title: "[Problem] "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public and shows your GitHub name.** Read everything before you send it. Never attach a game file or a key.
+        **Cette page est publique et montre votre nom GitHub.** Relisez tout avant d'envoyer. N'ajoutez jamais un fichier de jeu ni une clé.
+  - type: textarea
+    id: text
+    attributes:
+      label: What happened
+      description: In your own words. For a picture fault, add a screenshot by dropping it here. / Avec vos mots. Pour un défaut d'image, ajoutez une capture d'écran en la déposant ici.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Report data
+      description: Filled in by DjangoHee. / Rempli par DjangoHee.
+      render: json
+  - type: textarea
+    id: log
+    attributes:
+      label: Log excerpt
+      description: Optional. / Facultatif.
+      render: text
